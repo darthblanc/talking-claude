@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "__PROJECT_ROOT__/.claude/speak.sh",
+            "timeout": 120,
+            "statusMessage": "Speaking response..."
+          }
+        ]
+      }
+    ]
+  }
+}
